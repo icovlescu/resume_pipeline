@@ -82,6 +82,12 @@
   },
   {
    "id": "G2",
+   "title": "python_notebook is private or deleted",
+   "type": "repo_hidden",
+   "repo": "python_notebook"
+  },
+  {
+   "id": "G2",
    "title": "amsterdam-parking-pal is private, or public and archived",
    "type": "repo_hidden_or_archived",
    "repo": "amsterdam-parking-pal"
