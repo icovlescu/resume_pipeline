@@ -325,7 +325,7 @@
    "title": "Same BSc title on site and CV",
    "type": "same",
    "label": "BSc",
-   "regex": "BSc ([A-Za-z]+, [A-Za-z]+ and [A-Za-z ]+?),? Politehnica",
+   "regex": "BSc ([A-Z][A-Za-z ,]+?),? Politehnica",
    "sources": [
     {
      "url": "https://covlescu.com/",
