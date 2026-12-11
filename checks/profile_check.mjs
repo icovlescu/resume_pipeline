@@ -8,7 +8,7 @@ const file = process.argv[2] && process.argv[2].endsWith(".json") ? process.argv
 const only = process.argv.slice(2).filter((a) => !a.endsWith(".json"));
 const cfg = JSON.parse(readFileSync(file, "utf8"));
 const OWNER = cfg.owner;
-const UA = { "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 profile-check/1.0", accept: "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8", "accept-language": "en" };
+const UA = { "user-agent": "profile-check/1.0 (+https://covlescu.com)", accept: "*/*" };
 const cache = new Map();
 
 async function get(url, opts = {}) {
