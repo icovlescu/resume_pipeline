@@ -1,0 +1,22 @@
+name: profile-check
+# Checks the public profile from outside, anonymously: GitHub visibility, About texts, pins,
+# covlescu.com, the CV PDF, the linked projects and cross-site consistency.
+on:
+  push:
+    paths: ["checks/**", ".github/workflows/profile-check.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: "0 7 * * 1"   # Mondays 07:00 UTC (runs from the default branch only)
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - run: node checks/profile_check.mjs
+      - uses: actions/upload-artifact@v4
+        with: { name: profile-check-results, path: checks/out/results.json }

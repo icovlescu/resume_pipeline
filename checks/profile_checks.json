@@ -1,0 +1,395 @@
+{
+ "_comment": "Live checks for Iulian's public profile. Each id matches an item on the checklist page. Run by .github/workflows/profile-check.yml from GitHub's runners, anonymously, so it sees what a recruiter sees.",
+ "owner": "icovlescu",
+ "checks": [
+  {
+   "id": "G1",
+   "title": "Profile README repo is public",
+   "type": "repo_public",
+   "repo": "icovlescu"
+  },
+  {
+   "id": "G1",
+   "title": "Rosetta Stone repo is public",
+   "type": "repo_public",
+   "repo": "mcp_server_rosetta_stone"
+  },
+  {
+   "id": "G1",
+   "title": "Amsterdam Parking Guide repo is public",
+   "type": "repo_public",
+   "repo": "amsterdam-parking-guide"
+  },
+  {
+   "id": "G1",
+   "title": "Daily Food Advisor public edition is public",
+   "type": "repo_public",
+   "repo": "daily-food-advisor"
+  },
+  {
+   "id": "G1",
+   "title": "Skill Gap Bridger repo is public",
+   "type": "repo_public",
+   "repo": "skill-gap-bridger"
+  },
+  {
+   "id": "G1",
+   "title": "covlescu.com source is public",
+   "type": "repo_public",
+   "repo": "personal_page"
+  },
+  {
+   "id": "G1",
+   "title": "my_new_place stays public (skills graph code)",
+   "type": "repo_public",
+   "repo": "my_new_place"
+  },
+  {
+   "id": "G1",
+   "title": "GoodSocials v2 fork stays public",
+   "type": "repo_public",
+   "repo": "goodsocials"
+  },
+  {
+   "id": "G2",
+   "title": "resume_pipeline is private",
+   "type": "repo_hidden",
+   "repo": "resume_pipeline"
+  },
+  {
+   "id": "G2",
+   "title": "Daily Food Advisor production repo stays private",
+   "type": "repo_hidden",
+   "repo": "dailyfoodadvisor"
+  },
+  {
+   "id": "G2",
+   "title": "docker is private or deleted",
+   "type": "repo_hidden",
+   "repo": "docker"
+  },
+  {
+   "id": "G2",
+   "title": "exploratory is private or deleted",
+   "type": "repo_hidden",
+   "repo": "exploratory"
+  },
+  {
+   "id": "G2",
+   "title": "next-starter-template is private or deleted",
+   "type": "repo_hidden",
+   "repo": "next-starter-template"
+  },
+  {
+   "id": "G2",
+   "title": "amsterdam-parking-pal is private, or public and archived",
+   "type": "repo_hidden_or_archived",
+   "repo": "amsterdam-parking-pal"
+  },
+  {
+   "id": "G3",
+   "title": "career-ops fork deleted",
+   "type": "repo_hidden",
+   "repo": "career-ops"
+  },
+  {
+   "id": "G3",
+   "title": "JobSpy fork deleted",
+   "type": "repo_hidden",
+   "repo": "JobSpy"
+  },
+  {
+   "id": "G3",
+   "title": "Resume-Matcher fork deleted",
+   "type": "repo_hidden",
+   "repo": "Resume-Matcher"
+  },
+  {
+   "id": "G3",
+   "title": "ai-job-search fork deleted",
+   "type": "repo_hidden",
+   "repo": "ai-job-search"
+  },
+  {
+   "id": "G4",
+   "title": "GitHub name",
+   "type": "gh_user",
+   "field": "name",
+   "equals": "Iulian Mihai Covlescu"
+  },
+  {
+   "id": "G4",
+   "title": "GitHub bio",
+   "type": "gh_user",
+   "field": "bio",
+   "contains": "Independent AI builder"
+  },
+  {
+   "id": "G4",
+   "title": "GitHub website",
+   "type": "gh_user",
+   "field": "blog",
+   "matches": "^(https?://)?covlescu\\.com/?$"
+  },
+  {
+   "id": "G4",
+   "title": "GitHub location",
+   "type": "gh_user",
+   "field": "location",
+   "contains": "Amsterdam"
+  },
+  {
+   "id": "G5",
+   "title": "Pinned repositories",
+   "type": "gh_pins",
+   "repos": [
+    "mcp_server_rosetta_stone",
+    "daily-food-advisor",
+    "amsterdam-parking-guide",
+    "skill-gap-bridger",
+    "my_new_place",
+    "goodsocials"
+   ]
+  },
+  {
+   "id": "G5",
+   "title": "Profile README shows on github.com/icovlescu",
+   "type": "url",
+   "url": "https://github.com/icovlescu",
+   "contains": [
+    "How it maps to forward deployed engineering"
+   ]
+  },
+  {
+   "id": "G6",
+   "title": "About: Rosetta Stone",
+   "type": "repo_about",
+   "repo": "mcp_server_rosetta_stone",
+   "description_contains": "MVP ledger for auditing",
+   "description_not": "price",
+   "homepage": "https://rosetta.covlescu.com"
+  },
+  {
+   "id": "G6",
+   "title": "About: Amsterdam Parking Guide",
+   "type": "repo_about",
+   "repo": "amsterdam-parking-guide",
+   "description_contains": "resident permit",
+   "homepage": "https://covlescu.com/amsterdam_parking"
+  },
+  {
+   "id": "G6",
+   "title": "About: Daily Food Advisor",
+   "type": "repo_about",
+   "repo": "daily-food-advisor",
+   "description_contains": "what do I eat",
+   "homepage": "https://dailyfoodadvisor.com"
+  },
+  {
+   "id": "G6",
+   "title": "About: Skill Gap Bridger",
+   "type": "repo_about",
+   "repo": "skill-gap-bridger",
+   "description_contains": "Dutch",
+   "homepage": "https://covlescu.com/project/skill_gap_bridger/"
+  },
+  {
+   "id": "G6",
+   "title": "About: my_new_place",
+   "type": "repo_about",
+   "repo": "my_new_place",
+   "description_contains": "Skills-evidence graph",
+   "homepage": "https://covlescu.com/personal-page/skills/"
+  },
+  {
+   "id": "G6",
+   "title": "About: GoodSocials v2",
+   "type": "repo_about",
+   "repo": "goodsocials",
+   "description_contains": "Pavel Kucherbaev"
+  },
+  {
+   "id": "G6",
+   "title": "About: personal_page",
+   "type": "repo_about",
+   "repo": "personal_page",
+   "description_contains": "covlescu.com",
+   "homepage": "https://covlescu.com"
+  },
+  {
+   "id": "W1",
+   "title": "www.covlescu.com redirects to covlescu.com",
+   "type": "redirect",
+   "url": "https://www.covlescu.com/",
+   "to": "https://covlescu.com/"
+  },
+  {
+   "id": "S1",
+   "title": "Home page live with forward deployed framing",
+   "type": "url",
+   "url": "https://covlescu.com/",
+   "contains": [
+    "How this maps to forward deployed engineering",
+    "Daily Food Advisor"
+   ]
+  },
+  {
+   "id": "S1",
+   "title": "robots.txt",
+   "type": "url",
+   "url": "https://covlescu.com/robots.txt",
+   "contains": [
+    "Sitemap"
+   ]
+  },
+  {
+   "id": "S1",
+   "title": "llms.txt",
+   "type": "url",
+   "url": "https://covlescu.com/llms.txt",
+   "contains": [
+    "forward deployed"
+   ],
+   "not": [
+    "priced"
+   ]
+  },
+  {
+   "id": "S1",
+   "title": "Skills page",
+   "type": "url",
+   "url": "https://covlescu.com/personal-page/skills/",
+   "contains": [
+    "How my AI builder work maps"
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "Public CV: 2 pages, no phone or email, forward deployed line",
+   "type": "pdf",
+   "url": "https://covlescu.com/personal-page/Iulian_Mihai_Covlescu_CV.pdf",
+   "pages": 2,
+   "contains": [
+    "forward deployed"
+   ],
+   "not": [
+    "@",
+    "\\+31"
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "Rosetta Stone never says audited (only 'not an audit')",
+   "type": "url",
+   "url": "https://rosetta.covlescu.com/",
+   "not": [
+    "\\baudited\\b(?![^.]{0,40}\\bnot\\b)",
+    "An audited"
+   ]
+  },
+  {
+   "id": "S4",
+   "title": "Daily Food Advisor live",
+   "type": "url",
+   "url": "https://dailyfoodadvisor.com/"
+  },
+  {
+   "id": "S4",
+   "title": "Daily Food Advisor can be indexed by search engines",
+   "type": "url",
+   "url": "https://dailyfoodadvisor.com/",
+   "not": [
+    "noindex"
+   ]
+  },
+  {
+   "id": "S5",
+   "title": "Parking guide live",
+   "type": "url",
+   "url": "https://covlescu.com/amsterdam_parking/"
+  },
+  {
+   "id": "S6",
+   "title": "Skill Gap Bridger live",
+   "type": "url",
+   "url": "https://covlescu.com/project/skill_gap_bridger/"
+  },
+  {
+   "id": "C1",
+   "title": "Same BSc title on site and CV",
+   "type": "same",
+   "label": "BSc",
+   "regex": "BSc ([A-Za-z]+, [A-Za-z]+ and [A-Za-z ]+?),? Politehnica",
+   "sources": [
+    {
+     "url": "https://covlescu.com/",
+     "kind": "html"
+    },
+    {
+     "url": "https://covlescu.com/personal-page/Iulian_Mihai_Covlescu_CV.pdf",
+     "kind": "pdf"
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "title": "Same Dutch level on site and CV",
+   "type": "same",
+   "label": "Dutch",
+   "regex": "Dutch,? \\(?(?:currently )?([A-C][12](?:[–-][A-C][12])?)",
+   "sources": [
+    {
+     "url": "https://covlescu.com/",
+     "kind": "html"
+    },
+    {
+     "url": "https://covlescu.com/personal-page/Iulian_Mihai_Covlescu_CV.pdf",
+     "kind": "pdf"
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "title": "LinkedIn link is the same everywhere",
+   "type": "same",
+   "label": "LinkedIn",
+   "regex": "linkedin\\.com/in/([A-Za-z0-9-]+)",
+   "sources": [
+    {
+     "url": "https://covlescu.com/",
+     "kind": "html"
+    },
+    {
+     "url": "https://covlescu.com/llms.txt",
+     "kind": "html"
+    },
+    {
+     "url": "https://covlescu.com/personal-page/Iulian_Mihai_Covlescu_CV.pdf",
+     "kind": "pdf"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/icovlescu/icovlescu/HEAD/README.md",
+     "kind": "html"
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "title": "Old Lovable Supabase project deleted",
+   "type": "url_gone",
+   "urls": [
+    "https://jbmdstcqwpehtebfnnox.supabase.co/rest/v1/"
+   ]
+  },
+  {
+   "id": "M1",
+   "title": "LinkedIn top of profile updated (headline, About, Independent AI Builder)",
+   "type": "manual"
+  },
+  {
+   "id": "M2",
+   "title": "Native Dutch review of the new Skill Gap Bridger sentences",
+   "type": "manual"
+  }
+ ]
+}
