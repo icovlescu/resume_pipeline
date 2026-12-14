@@ -271,12 +271,12 @@
   },
   {
    "id": "S2",
-   "title": "Public CV: 2 pages, no phone or email, forward deployed line",
+   "title": "Public CV: 2 pages, no phone or email, leadership summary",
    "type": "pdf",
    "url": "https://covlescu.com/personal-page/Iulian_Mihai_Covlescu_CV.pdf",
    "pages": 2,
    "contains": [
-    "forward deployed"
+    "Data science and AI leader"
    ],
    "not": [
     "@",
